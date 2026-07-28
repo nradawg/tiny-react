@@ -1,0 +1,22 @@
+{
+  "name": "tiny-react-vdom",
+  "version": "0.1.0",
+  "description": "A virtual DOM from scratch in TypeScript — createElement, keyed reconciliation, targeted patching, function components. Runs against any DOM-shaped host; the tests use a from-scratch one that records every mutation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "vitest run"
+  },
+  "keywords": ["virtual-dom", "react", "reconciliation", "diff", "build-your-own-x"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
